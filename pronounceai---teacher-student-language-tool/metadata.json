@@ -1,0 +1,7 @@
+{
+  "name": "PronounceAI - Teacher-Student Language Tool",
+  "description": "An educational platform for language teachers to assign pronunciation tasks and for students to receive instant AI-powered feedback using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
